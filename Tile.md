@@ -1,6 +1,6 @@
 # Tile Module Documentation
 
-This module (`src/tile.rs`) defines the core data structures for representing individual tiles in the game's grid-based map system. It provides simple, copyable types for tile kinds and their visual icons, along with display formatting for rendering.
+This module (`src/grid/tile.rs`) defines the core data structures for representing individual tiles in the game's grid-based map system. It provides simple, copyable types for tile kinds and their visual icons, along with display formatting for rendering.
 
 ## Overview
 
