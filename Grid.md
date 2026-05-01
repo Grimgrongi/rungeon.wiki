@@ -1,6 +1,6 @@
 # Grid Module Documentation
 
-This module (`src/grid.rs`) implements a recursive grid data structure for representing hierarchical map layouts in the game. It supports nested grids (rooms) and individual tiles, with display formatting for rendering the entire structure as text.
+This module (`src/grid/mod.rs`) implements a recursive grid data structure for representing hierarchical map layouts in the game. It supports nested grids (rooms) and individual tiles, with display formatting for rendering the entire structure as text.
 
 ## Overview
 
